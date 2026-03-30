@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="RoundedDialog" parent="Theme.AppCompat.Dialog">
+        <item name="android:background">@drawable/rounded_corner</item>
+        <item name="android:windowMinWidthMajor">80%</item>
+    </style>
+</resources>
+

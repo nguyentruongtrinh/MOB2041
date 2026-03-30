@@ -1,0 +1,75 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    tools:context=".RevenueStatisticsActivity">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Chọn ngày bắt đầu"
+        android:textStyle="bold|italic"
+        android:textColor="@color/blue"
+        android:textSize="18sp" />
+
+    <EditText
+        android:id="@+id/startDate"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="8dp"
+        android:hint="YYYY-MM-DD"
+        android:focusable="false"
+        android:clickable="true"
+        android:background="@drawable/bg_gray"
+        android:layout_marginTop="3dp"
+        />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Chọn ngày kết thúc"
+        android:textSize="18sp"
+        android:textStyle="bold|italic"
+        android:textColor="@color/yellow"
+        android:layout_marginTop="16dp" />
+
+    <EditText
+        android:id="@+id/endDate"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="8dp"
+        android:background="@drawable/bg_gray"
+        android:hint="YYYY-MM-DD"
+        android:focusable="false"
+        android:clickable="true" />
+
+    <Button
+        android:id="@+id/btnGenerateReport"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Thống kê doanh thu"
+        android:layout_gravity="center"
+        android:backgroundTint="@color/blue"
+        android:layout_marginTop="16dp" />
+
+    <TextView
+        android:id="@+id/totalRevenue"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Tổng doanh thu: "
+        android:layout_gravity="center"
+        android:textSize="19sp"
+        android:textColor="@color/orange"
+        android:layout_marginTop="10dp"
+        android:layout_marginBottom="4dp"
+        android:textStyle="bold"/>
+
+    <com.github.mikephil.charting.charts.LineChart
+        android:id="@+id/lineChart"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:visibility="gone" />
+</LinearLayout>

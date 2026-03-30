@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <ImageView
+        android:id="@+id/ivKhachHang"
+        android:layout_width="100dp"
+        android:layout_height="100dp"
+        android:layout_gravity="center"
+        android:scaleType="centerCrop"
+        android:src="@drawable/profile" />
+
+    <EditText
+        android:id="@+id/etTenKhachHang"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Tên Khách Hàng"
+        android:textAlignment="center"
+        android:layout_marginBottom="18dp"
+        android:background="@drawable/edit_text_border"
+        android:padding="10dp"
+        android:layout_marginTop="10dp"
+        />
+
+    <EditText
+        android:id="@+id/etDiaChi"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Địa Chỉ"
+        android:textAlignment="center"
+        android:layout_marginBottom="18dp"
+        android:background="@drawable/edit_text_border"
+        android:padding="10dp"
+        />
+
+    <EditText
+        android:id="@+id/etSoDienThoai"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Số Điện Thoại"
+        android:inputType="phone"
+        android:textAlignment="center"
+        android:layout_marginBottom="18dp"
+        android:background="@drawable/edit_text_border"
+        android:padding="10dp"
+        />
+</LinearLayout>

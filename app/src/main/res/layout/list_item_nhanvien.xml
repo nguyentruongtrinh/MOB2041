@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:padding="8dp"
+    android:layout_marginBottom="15dp"
+    android:background="@drawable/bg_listview_nhanvien"
+    >
+
+    <ImageView
+        android:id="@+id/ivNhanVien"
+        android:layout_width="100dp"
+        android:layout_height="100dp"
+        android:layout_gravity="center_vertical"
+        android:scaleType="centerCrop"
+        android:src="@drawable/profile"
+        android:layout_marginEnd="16dp" />
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/tvMaNhanVien"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Mã Nhân Viên"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:paddingBottom="4dp"/>
+
+        <TextView
+            android:id="@+id/tvTenNhanVien"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Tên Nhân Viên"
+            android:textSize="16sp"
+            android:paddingBottom="4dp"
+            android:textColor="@color/orange"
+            />
+
+        <TextView
+            android:id="@+id/tvSoDienThoai"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Số Điện Thoại"
+            android:textSize="16sp"
+            android:paddingBottom="4dp"
+            android:textColor="@color/green"
+            />
+
+        <TextView
+            android:id="@+id/tvLuong"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Lương"
+            android:textSize="16sp" />
+
+    </LinearLayout>
+
+</LinearLayout>

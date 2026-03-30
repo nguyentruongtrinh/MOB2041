@@ -1,0 +1,155 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Khách hàng: "
+        android:textStyle="bold"
+        android:textColor="@color/orange"
+        />
+
+    <Spinner
+        android:id="@+id/spinnerKhachHang"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="13dp"
+
+         />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Nhân viên hổ trợ:"
+        android:textStyle="bold"
+        android:textColor="@color/yellow"
+        />
+
+    <Spinner
+        android:id="@+id/spinnerNhanVien"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="13dp"
+         />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Sản phẩm:"
+        android:textStyle="bold"
+        android:textColor="@color/colorPrimary"
+        />
+
+    <Spinner
+        android:id="@+id/spinnerSanPham"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="8dp"
+        />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        >
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Số lượng:"
+            android:textStyle="bold"
+            />
+
+        <EditText
+            android:id="@+id/etSoLuong"
+            android:layout_width="129sp"
+            android:layout_height="wrap_content"
+            android:hint="Nhập số lượng"
+            android:inputType="number"
+            android:layout_marginBottom="10dp"
+            android:layout_marginStart="5sp"
+            android:textColor="@color/yellow"
+            />
+
+
+    </LinearLayout>
+
+    <EditText
+        android:id="@+id/etNgayMua"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Chọn Ngày Mua"
+        android:focusable="false"
+        android:clickable="true"
+        android:layout_marginBottom="10dp"
+        />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        >
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Tổng tiền: "
+            android:textSize="16sp"
+            />
+
+        <TextView
+            android:id="@+id/tvGiaMua"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Giá Mua"
+            android:layout_marginBottom="8dp"
+            android:textColor="@color/orange"
+            android:layout_marginStart="3dp"
+            android:textSize="16sp"
+            />
+
+    </LinearLayout>
+
+    <CheckBox
+        android:id="@+id/cbTrangThai"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Đã thanh toán"
+        android:textColor="@color/green"
+        />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="16dp"
+        android:gravity="center"
+        android:weightSum="2"
+        >
+
+        <Button
+            android:id="@+id/btnSave"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="8dp"
+            android:text="Save"
+            android:layout_margin="5dp"
+            android:backgroundTint="@color/orange"
+            android:layout_weight="1"
+            />
+
+        <Button
+            android:id="@+id/btnCancel"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="Cancel"
+            android:backgroundTint="@color/blue"
+            android:layout_weight="1"
+            />
+
+    </LinearLayout>
+
+</LinearLayout>

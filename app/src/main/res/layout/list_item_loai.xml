@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:layout_marginBottom="15dp"
+    android:background="@drawable/bg_listview_nhanvien"
+    >
+
+    <TextView
+        android:id="@+id/tvMaLoai"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Mã loại"
+        android:textStyle="bold"
+        android:textSize="16sp"/>
+
+    <TextView
+        android:id="@+id/tvTenLoai"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Tên loại"
+        android:textSize="14sp"
+        android:layout_marginTop="4dp"
+        android:textColor="@color/green"
+        />
+
+</LinearLayout>

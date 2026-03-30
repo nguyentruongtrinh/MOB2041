@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="5dp"
+    android:layout_marginTop="10dp"
+    android:layout_marginBottom="10dp"
+    android:layout_margin="12dp"
+    android:background="@drawable/bg_list_invoice"
+    >
+
+    <TextView
+        android:id="@+id/txtMaHoaDon"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Mã hóa đơn"
+        android:textStyle="bold"
+        android:layout_marginStart="15sp"
+        android:layout_marginBottom="3sp"
+        />
+
+    <TextView
+        android:id="@+id/txtTenKhachHang"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Tên khách hàng"
+        android:textColor="@color/colorPrimary"
+        android:layout_marginStart="15sp"
+        android:layout_marginBottom="3sp"
+        />
+
+    <TextView
+        android:id="@+id/txtTenSanPham"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Tên sản phẩm"
+        android:textColor="@color/orange"
+        android:layout_marginStart="15sp"
+        android:layout_marginBottom="3sp"
+        />
+
+    <TextView
+        android:id="@+id/txtSoLuong"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Số lượng"
+        android:layout_marginStart="15sp"
+        android:layout_marginBottom="3sp"
+        />
+
+    <TextView
+        android:id="@+id/txtGia"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Giá"
+        android:textColor="@color/green"
+        android:layout_marginStart="15sp"
+        android:layout_marginBottom="3sp"
+        />
+
+    <TextView
+        android:id="@+id/txtNgayMua"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Ngày mua"
+        android:layout_marginStart="15sp"
+        android:layout_marginBottom="3sp"
+        />
+
+    <TextView
+        android:id="@+id/txtTrangThai"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Trạng thái"
+        android:textColor="@color/yellow"
+        android:layout_marginStart="15sp"
+        android:layout_marginBottom="3sp"
+        />
+
+</LinearLayout>
